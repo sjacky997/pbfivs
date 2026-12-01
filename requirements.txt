@@ -1,0 +1,6 @@
+Flask
+gmssl
+pymupdf                  # ← 不指定版本
+cryptography
+filelock
+flask-limiter

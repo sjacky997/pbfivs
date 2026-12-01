@@ -1,0 +1,16 @@
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+
+.DS_Store
+
+uploads/
+reports/
+*.log
+*.lock
+
+keyfile.key
+encrypted_private.bin
+users.json
+whitelist.json
