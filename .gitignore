@@ -14,3 +14,7 @@ keyfile.key
 encrypted_private.bin
 users.json
 whitelist.json
+
+# signing identities — never commit (see Evidence/Evidence_Log.md)
+*.p12
+*.pfx
